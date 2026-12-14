@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>humilla2 · Descárgala gratis</title>
+<meta name="description" content="Juega al 4 en raya, parchís, hundir la flota, El Enterao y El Tabique mientras te llueven vituperios. Gratis en Android y iPhone.">
+<!-- Vista previa al compartir el enlace (WhatsApp, Telegram, redes) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="humilla2">
+<meta property="og:title" content="humilla2 · Juega y que te humillen">
+<meta property="og:description" content="4 en raya, parchís, flota, El Enterao y El Tabique… con vituperios. Gratis en Android y iPhone.">
+<meta property="og:url" content="https://linzstudioweb.github.io/humilla2/descargar">
+<meta property="og:image" content="https://linzstudioweb.github.io/humilla2/humilla2-compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="humilla2-icono.png">
+<script>
+  // Un solo enlace para todos: en un iPhone/iPad va a la App Store, en un Android a Google Play.
+  // En el ordenador (o si algo falla) se queda en esta pagina con los dos botones.
+  (function () {
+    var IOS = 'https://apps.apple.com/es/app/id6841201133';
+    var ANDROID = 'https://play.google.com/store/apps/details?id=com.linzstudioweb.humilla2';
+    var ua = navigator.userAgent || '';
+    var esIos = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var esAndroid = /Android/i.test(ua);
+    if (location.hash === '#quedarse') return; // para ver la pagina sin saltar
+    if (esIos) location.replace(IOS);
+    else if (esAndroid) location.replace(ANDROID);
+  })();
+</script>
+<style>
+:root{color-scheme:dark;--bg:#15131f;--ink:#f4f1ff;--dim:#a9a3c4;--acc:#ff4f6d;--amarillo:#ffd166;--panel:#211d33}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:32px 20px}
+main{max-width:420px;width:100%;text-align:center}
+img.icono{width:120px;height:120px;border-radius:28px;box-shadow:0 10px 40px rgba(255,79,109,.25)}
+h1{font-size:38px;line-height:1.05;margin:22px 0 8px;font-weight:900;letter-spacing:-.01em}
+p{color:var(--dim);margin:0 0 26px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 18px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;margin:0 0 12px;color:var(--bg);background:var(--amarillo)}
+.btn.ios{background:var(--ink)}
+.btn svg{width:24px;height:24px;flex:none}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+small{display:block;color:var(--dim);margin-top:14px;font-size:14px}
+small a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+  <img class="icono" src="humilla2-icono.png" alt="humilla2">
+  <h1>humilla2</h1>
+  <p>Juega al 4 en raya, parchís, hundir la flota, El Enterao y El Tabique mientras te llueven vituperios.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.linzstudioweb.humilla2">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>
+    Descargar en Google Play
+  </a>
+  <a class="btn ios" href="https://apps.apple.com/es/app/id6841201133">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+    Descargar en la App Store
+  </a>
+  <small>Gratis. Hecha en España. <a href="./">Más información</a></small>
+</main>
+</body>
+</html>
