@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🥊 Te han retado en humilla2</title>
+<meta name="description" content="4 en raya o ajedrez. El que pierda se come un vituperio. Acepta el reto en la app.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="humilla2">
+<meta property="og:title" content="🥊 Te han retado en humilla2">
+<meta property="og:description" content="El que pierda se come un vituperio. ¿Aceptas o te rajas?">
+<meta property="og:image" content="https://linzstudioweb.github.io/humilla2/humilla2-compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="humilla2-icono.png">
+<style>
+:root{color-scheme:dark;--bg:#15131f;--ink:#f4f1ff;--dim:#a9a3c4;--acc:#ff4f6d;--amarillo:#ffd166;--turquesa:#3fd1c5;--panel:#221f33}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:28px 20px}
+main{max-width:420px;width:100%;text-align:center}
+img.icono{width:96px;height:96px;border-radius:24px}
+h1{font-size:32px;line-height:1.1;margin:18px 0 8px;font-weight:900}
+p{color:var(--dim);margin:0 0 20px}
+.codigo{background:var(--panel);border-radius:18px;padding:16px;margin:0 0 18px}
+.codigo small{display:block;color:var(--dim);font-size:14px;font-weight:700}
+.codigo b{display:block;font-size:42px;letter-spacing:8px;color:var(--amarillo);margin-top:4px}
+.btn{display:block;width:100%;padding:16px;border-radius:16px;font-weight:900;font-size:18px;text-decoration:none;margin:0 0 12px;color:var(--bg);background:var(--turquesa)}
+.btn.sec{background:var(--panel);color:var(--ink)}
+.pasos{color:var(--dim);font-size:15px;text-align:left;background:var(--panel);border-radius:16px;padding:14px 18px;margin-top:8px}
+.pasos ol{margin:6px 0 0;padding-left:20px}
+</style>
+</head>
+<body>
+<main>
+  <img class="icono" src="humilla2-icono.png" alt="humilla2">
+  <h1>🥊 Te han retado</h1>
+  <p id="juego">4 en raya por turnos. El que pierda se come un vituperio.</p>
+  <div class="codigo"><small>CÓDIGO DEL RETO</small><b id="codigo">······</b></div>
+  <a class="btn" id="abrir" href="#">Abrir en humilla2</a>
+  <a class="btn sec" id="tienda" href="descargar">¿No la tienes? Descárgala gratis</a>
+  <div class="pasos">Si no se abre sola:
+    <ol><li>Abre humilla2</li><li>Pulsa <b>🥊 Retos</b></li><li>En «¿Te han pasado un código?» escribe el código de arriba</li></ol>
+  </div>
+</main>
+<script>
+(function () {
+  var m = location.search.match(/[?&]c=([A-Za-z0-9]{6})/);
+  var cod = m ? m[1].toUpperCase() : '';
+  document.getElementById('codigo').textContent = cod || '······';
+  if (/[?&]j=a/.test(location.search)) {
+    document.getElementById('juego').textContent = 'Ajedrez en directo, 5 minutos cada uno. El que pierda se come un vituperio.';
+    document.querySelector('h1').textContent = '♟️ Te han retado al ajedrez';
+  }
+  var esquema = 'humilla2://reto/' + cod;
+  var ua = navigator.userAgent || '';
+  var android = /Android/i.test(ua);
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var play = 'https://play.google.com/store/apps/details?id=com.linzstudioweb.humilla2';
+  var appstore = 'https://apps.apple.com/es/app/id6841201133';
+  var abrir = document.getElementById('abrir');
+  if (android) {
+    // En Android: abre la app si esta instalada; si no, Google Play.
+    abrir.href = 'intent://reto/' + cod + '#Intent;scheme=humilla2;package=com.linzstudioweb.humilla2;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+    document.getElementById('tienda').href = play;
+    if (cod && location.hash !== '#quedarse') setTimeout(function () { location.href = abrir.href; }, 300);
+  } else {
+    abrir.href = esquema;
+    if (ios) document.getElementById('tienda').href = appstore;
+  }
+})();
+</script>
+</body>
+</html>
