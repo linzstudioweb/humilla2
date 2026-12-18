@@ -62,7 +62,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
 <header>
   <div class="sello"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 6h22a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H14l-6 5v-5H5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z" fill="var(--acc)"/><circle cx="10" cy="14.5" r="2" fill="var(--bg)"/><circle cx="16" cy="14.5" r="2" fill="var(--bg)"/><circle cx="22" cy="14.5" r="2" fill="var(--bg)"/></svg><span>humilla2</span></div>
   <h1>Política de privacidad</h1>
-  <p class="sub">Última actualización: 25 de noviembre de 2026</p>
+  <p class="sub">Última actualización: 18 de diciembre de 2026</p>
   
 </header>
 <nav class="scroll" aria-label="Secciones">
@@ -77,6 +77,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
       <ul>
         <li>Tu @usuario, tu correo y tu contraseña (cifrada)</li>
         <li>Los audios que envías y su texto</li>
+        <li>Tus amigos, tus partidas contra ellos y los audios que mandas en ellas</li>
         <li>Diamantes, racha, partidas, duelos y votos</li>
         <li>Tu colección y tus estadísticas</li>
         <li>Denuncias que haces y gente que bloqueas</li>
@@ -93,8 +94,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
   <ul class="clave">
     <li>Para las partidas de prueba no te pedimos nada. Para seguir, creas tu perfil con usuario, contraseña y un correo que solo sirve para recuperar la contraseña.</li>
     <li>No te pedimos teléfono ni nombre real, y tu correo no lo ve nadie.</li>
-    <li>No vendemos tus datos. Ahora mismo no hay publicidad ni herramientas de seguimiento.</li>
-    <li>Tu voz solo se publica si tú envías un audio y lo aprobamos.</li>
+    <li>No vendemos tus datos. La app es gratis gracias a anuncios de Google, y solo serán personalizados si das permiso.</li>
+    <li>Tu voz se publica en el juego si envías un vituperio y lo aprobamos. Los audios que mandas a un amigo durante una partida los oye él, y también podemos usarlos como vituperios del juego.</li>
     <li>Puedes borrar tu cuenta y todos tus datos desde la propia app, en el momento. <a href="borrar-cuenta.html">Cómo borrar tu cuenta</a>.</li>
   </ul>
 </section>
@@ -114,6 +115,10 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
       <tr><td>Nombre de usuario (@usuario)</td><td>Servidor</td><td>Entrar en tu cuenta y mostrarlo a otros jugadores como autor de tus audios y en el ranking.</td></tr>
       <tr><td>Correo electrónico</td><td>Servidor</td><td>Confirmar que es tuyo con un código, entrar en tu cuenta y recuperar la contraseña. No se lo enseñamos a nadie y no lo usamos para publicidad.</td></tr>
       <tr><td>Contraseña</td><td>Servidor, cifrada</td><td>Entrar en tu cuenta. Se guarda cifrada: nadie puede leerla, tampoco nosotros.</td></tr>
+      <tr><td>Amigos y partidas</td><td>Servidor</td><td>Las solicitudes de amistad que mandas y aceptas, tus amigos, las invitaciones a partidas, las partidas contra ellos (jugadas, tiempo y resultado), los vituperios que os dedicáis y tus puntos en el ranking de cada juego.</td></tr>
+      <tr><td>Audios de partida</td><td>Servidor</td><td>Los audios que grabas y mandas a tu rival durante una partida, con su duración y fecha, y si alguien los ha reportado. Sirven para que los oiga tu rival y, si los elegimos, para convertirlos en vituperios del juego (ver <a href="#voz">Tu voz</a>).</td></tr>
+      <tr><td>Avisos</td><td>Servidor</td><td>Si los activas, un identificador de tu móvil para enviarte avisos (por ejemplo, cuando un amigo te invita a una partida o te toca jugar). Puedes apagarlos en Ajustes.</td></tr>
+      <tr><td>Publicidad</td><td>Google AdMob</td><td>Para mostrar anuncios, Google trata datos técnicos de tu móvil y, solo si das permiso, su identificador de publicidad para personalizarlos.</td></tr>
       <tr><td>Audios que envías</td><td>Servidor</td><td>La grabación, el texto que escribes con ella, su duración, si la firmas o es anónima, y su estado de revisión (con el motivo, si se rechaza). Sirven para revisarlos y, si se aprueban, publicarlos en el juego.</td></tr>
       <tr><td>Datos de juego</td><td>Servidor</td><td>Diamantes, racha diaria, número de partidas, vituperios desbloqueados, nivel, veces que han sonado tus audios, duelos y votos, y la fecha en que aceptaste las normas para grabar.</td></tr>
       <tr><td>Denuncias y bloqueos</td><td>Servidor</td><td>Las denuncias que haces sobre audios y las personas que bloqueas, para moderar el contenido y que no vuelvas a oír a quien bloqueas.</td></tr>
@@ -123,7 +128,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
       <tr><td>Ajustes</td><td>Solo en tu móvil</td><td>Que la app recuerde tus preferencias, como el sonido.</td></tr>
     </tbody>
   </table>
-  <p>La app usa el micrófono solo mientras grabas un audio, y solo si le das permiso. No accede a tus contactos, tus fotos ni tu ubicación. No hay compras con dinero real.</p>
+  <p>La app usa el micrófono solo mientras grabas un audio (un vituperio o un audio para tu rival en una partida), y solo si le das permiso. No accede a tus contactos, tus fotos ni tu ubicación. No hay compras con dinero real.</p>
 </section>
 
 <section id="finalidades">
@@ -133,17 +138,23 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
     <tbody>
       <tr><td>Que puedas jugar: tu cuenta, entrar con tu contraseña, recuperarla, partidas, diamantes, racha, colección, duelos y ranking</td><td>Ejecución del contrato: las <a href="condiciones-uso.html">condiciones de uso</a> que aceptas al crear tu cuenta (art. 6.1.b)</td></tr>
       <tr><td>Publicar en el juego los audios que envías</td><td>Tu consentimiento, que das al aceptar las normas para grabar y al enviar cada audio (art. 6.1.a). Puedes retirarlo cuando quieras: ver <a href="#voz">Tu voz</a>.</td></tr>
+      <tr><td>Hacer llegar a tu rival los audios que le mandas en una partida</td><td>Ejecución del contrato (art. 6.1.b): es una función del juego que usas tú</td></tr>
+      <tr><td>Usar los audios de partida como vituperios del juego</td><td>Tu consentimiento, que das al aceptar las normas para grabar y al mandar cada audio sabiendo que puede usarse así (art. 6.1.a). Puedes retirarlo cuando quieras: ver <a href="#voz">Tu voz</a>.</td></tr>
+      <tr><td>Mostrar anuncios</td><td>Tu consentimiento para los anuncios personalizados, que das (o no) en el aviso de privacidad de la app y puedes cambiar en Ajustes (art. 6.1.a). Los anuncios sin personalizar, en nuestro interés legítimo en que la app sea gratis (art. 6.1.f)</td></tr>
       <tr><td>Revisar audios, atender denuncias, evitar trampas y abusos, y mantener la seguridad</td><td>Interés legítimo en que el juego sea seguro y legal (art. 6.1.f) y cumplimiento de obligaciones legales, como el Reglamento de Servicios Digitales (art. 6.1.c)</td></tr>
       <tr><td>Responder a tus mensajes y atender tus derechos</td><td>Cumplimiento de obligaciones legales (art. 6.1.c)</td></tr>
     </tbody>
   </table>
-  <p>No usamos tus datos para crear perfiles publicitarios.</p>
+  <p>Nosotros no creamos perfiles publicitarios con tus datos. Google solo personaliza los anuncios si das permiso.</p>
 </section>
 
 <section id="voz">
   <h2>4. Tu voz y lo que publicas</h2>
   <p>Tu voz es un dato personal. Cuando envías un audio, primero lo revisamos a mano. Si cumple las normas, se publica: sonará en los móviles de otros jugadores, con tu @usuario o como anónimo, según elijas al enviarlo. Otros jugadores podrán compartirlo con sus amigos desde la app, por ejemplo por WhatsApp, salvo si es Hardcore: ese contenido es privado y solo suena dentro del juego.</p>
-  <p>Si lo rechazamos, te mostramos el motivo en tu Perfil. Si un audio publicado recibe denuncias de tres jugadores distintos, deja de sonar automáticamente hasta que lo revisemos. No tomamos ninguna otra decisión automatizada sobre ti.</p>
+  <h3>Audios en las partidas contra amigos</h3>
+  <p>Durante una partida puedes grabar un audio de hasta 6 segundos y mandárselo a tu rival. Lo oye él, en ese momento, y nadie más. Puede silenciarte o reportar el audio; los audios reportados los revisamos.</p>
+  <p>Además, podemos escuchar los audios de partida y elegir algunos para que suenen en el juego como vituperios, sin tu @usuario salvo que nos digas lo contrario. Al grabar lo ves indicado debajo del botón. Si no quieres que se use ninguno de tus audios, escríbenos y dejaremos de usarlos; si alguno ya se ha publicado, lo retiraremos.</p>
+  <p>Si un vituperio que envías lo rechazamos, te mostramos el motivo en tu Perfil. Si un audio publicado recibe denuncias de tres jugadores distintos, deja de sonar automáticamente hasta que lo revisemos. No tomamos ninguna otra decisión automatizada sobre ti.</p>
   <p>No usamos tu voz para identificarte de forma biométrica ni para entrenar sistemas de inteligencia artificial.</p>
   <p>Para retirar tu consentimiento, borra tu cuenta desde la app (se borran todos tus audios) o escríbenos indicando qué audio quieres quitar. Dejará de sonar en el juego, aunque no podemos borrar las copias que otras personas ya hayan compartido fuera de la app.</p>
 </section>
@@ -151,13 +162,15 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
 <section id="destinatarios">
   <h2>5. Quién puede ver tus datos</h2>
   <ul>
-    <li><b>Otros jugadores</b> ven tu @usuario y tus audios publicados, y su posición en el ranking. Nunca ven tu fecha de nacimiento, tus denuncias ni tus bloqueos.</li>
+    <li><b>Otros jugadores</b> ven tu @usuario y tus audios publicados, y su posición en el ranking. Tus amigos ven tus partidas contra ellos, y tu rival oye los audios que le mandas. Nunca ven tu fecha de nacimiento, tus denuncias ni tus bloqueos.</li>
     <li><b>Supabase Inc.</b> aloja la base de datos, los audios y el sistema de inicio de sesión como encargado del tratamiento, y solo trata los datos siguiendo nuestras instrucciones.</li>
     <li><b>Resend, Inc.</b> envía los correos con los códigos (para confirmar tu correo y para recuperar la contraseña) como encargado del tratamiento. Solo recibe tu correo y el código.</li>
+    <li><b>Expo (650 Industries, Inc.)</b> hace llegar a tu móvil los avisos, si los activas, como encargado del tratamiento. Solo recibe el identificador de avisos y el texto del aviso.</li>
+    <li><b>Google Ireland Ltd.</b> (Google AdMob) muestra los anuncios. Para los personalizados actúa según tu permiso y su propia política: <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos</a>.</li>
     <li><b>Las apps a las que compartes</b> un audio (WhatsApp, TikTok u otras) reciben el archivo que tú decides enviar, y lo tratan según su propia política de privacidad.</li>
     <li><b>Autoridades</b>: solo si una ley nos obliga, por ejemplo ante un requerimiento judicial o policial.</li>
   </ul>
-  <p>Si Supabase o Resend tratan algún dato fuera del Espacio Económico Europeo, la transferencia se ampara en las cláusulas contractuales tipo aprobadas por la Comisión Europea.</p>
+  <p>Si Supabase, Resend, Expo o Google tratan algún dato fuera del Espacio Económico Europeo, la transferencia se ampara en las cláusulas contractuales tipo aprobadas por la Comisión Europea.</p>
 </section>
 
 <section id="plazos">
@@ -165,7 +178,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
   <table class="stack">
     <thead><tr><th>Datos</th><th>Plazo</th></tr></thead>
     <tbody>
-      <tr><td>Cuenta (usuario, correo y contraseña), audios (también los rechazados) y datos de juego</td><td>Mientras tengas la cuenta. Al borrarla se eliminan en el momento.</td></tr>
+      <tr><td>Cuenta (usuario, correo y contraseña), audios (también los rechazados y los de partida), amigos, partidas y datos de juego</td><td>Mientras tengas la cuenta. Al borrarla se eliminan en el momento.</td></tr>
       <tr><td>Cuentas de prueba que nunca crearon perfil</td><td>No llevan tu nombre ni tu correo. Las borramos cuando llevan 60 días sin jugar.</td></tr>
       <tr><td>Copias de seguridad del proveedor</td><td>Se sobrescriben solas en un máximo de 30 días.</td></tr>
       <tr><td>Registros técnicos de conexión</td><td>Un máximo de 90 días.</td></tr>
@@ -194,7 +207,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;colo
 
 <section id="cambios">
   <h2>10. Publicidad y cambios en esta política</h2>
-  <p>Ahora mismo la app no muestra publicidad. Si en el futuro la incluimos, por ejemplo con Google AdMob, actualizaremos antes esta política y, cuando la ley lo exija, te pediremos permiso en la app.</p>
+  <p>La app muestra anuncios de Google AdMob: entre partidas y cuando eliges ver uno a cambio de diamantes. La primera vez te preguntamos si aceptas anuncios personalizados (y, en iPhone, Apple te pregunta si permites el seguimiento). Puedes cambiar tu respuesta cuando quieras en Ajustes → Privacidad de los anuncios. Digas lo que digas, puedes jugar igual.</p>
   <p>Si cambiamos algo importante, lo avisaremos en la app. La fecha de arriba indica la última versión.</p>
 </section>
 </main>
